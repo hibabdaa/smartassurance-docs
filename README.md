@@ -1,29 +1,16 @@
-@"
-# SmartAssurance
+# SmartAssurance - Documentation Globale
 
-Application web de gestion des demandes de remboursement avec détection de fraude (moteur de règles + agent IA).
+Projet PFA (5DSIM G3 - EMSI) : Plateforme intelligente de gestion des demandes de remboursement avec détection automatique de fraude.
 
-## Équipe
+## 👥 Équipe
 - BDAA Hiba
 - TEMRI Sondous
-- 5DSIM G3 — EMSI
 - Encadré par : Pr. Wahid Said — 2025/2026
 
-## Stack
-- Java 17 / Spring Boot 3.x
-- MySQL 8
-- Thymeleaf / HTML / CSS
-- Spring Security (BCrypt)
-- Agent IA : appel API LLM
+## 🏗️ Architecture globale
+Le projet est divisé en 3 dépôts :
+- **smartassurance-backend** : API REST Spring Boot (Java 17) + base MySQL
+- **smartassurance-frontend** : Interface React + Vite
+- **smartassurance-docs** : Documentation, UML, scripts SQL, rapport
 
-## Structure
-- \`backend/\` : application Spring Boot
-- \`db/\` : scripts SQL (schema, seed)
-- \`docs/\` : documentation (UML, architecture, planning)
-
-## Lancement
-1. Créer la base : \`mysql -u root -p < db/schema.sql\`
-2. Copier \`.env.example\` → \`.env\` et renseigner les valeurs
-3. \`cd backend\` puis \`.\mvnw.cmd spring-boot:run\`
-4. http://localhost:8080
-   "@ | Out-File -FilePath .\README.md -Encoding utf8
+### Flux applicatif
