@@ -13,4 +13,23 @@ Le projet est divisé en 3 dépôts :
 - **smartassurance-frontend** : Interface React + Vite
 - **smartassurance-docs** : Documentation, UML, scripts SQL, rapport
 
-### Flux applicatif
+## Preuve d'utilisation des agents IA
+
+### Rôles des agents
+- **Agent Backend** : génère entités, DTO, services, contrôleurs et tests
+  en respectant AGENTS.md (couches, @Valid, tests obligatoires).
+- **Agent Frontend** : génère pages React et tests Vitest en respectant
+  AGENTS.md (Axios, ProtectedRoute, Toast, tests co-localisés).
+
+### Prompts utilisés
+Voir docs/agents/prompts/ :
+- backend-facture-module.md
+- frontend-factures-page.md
+
+### Commits générés
+(voir docs/agents/preuve-execution.md)
+
+### Résultats
+- .\mvnw.cmd test : tous les tests passent
+- npm test : tous les tests passent
+- SonarCloud : Quality Gate PASS (couverture inchangée à 0 %, JaCoCo non branché)
