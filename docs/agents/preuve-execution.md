@@ -172,3 +172,20 @@ npm run lint
 - Couverture : Login, Logout, Admin, Gestionnaire (Demandes + Factures),
   Client (Dashboard + Demandes + Détails), Export Excel
 - `.\mvnw.cmd test` → 41/41
+
+### Couverture de code frontend ≥ 90 %
+- Vitest coverage (provider v8), seuil 90 % dans `vite.config.js`
+- 19 fichiers de test, 129 tests (unitaires + intégration)
+- Couverture : 99,09 % lignes, 97,81 % branches, 98,48 % fonctions, 98,59 % statements
+- Tests d'intégration : `src/test/integration/parcours.test.jsx`
+  (login→dashboard, cycle de vie facture, création demande→liste)
+- `npm run test:coverage` → 129/129, seuil 90 % OK
+- Rapport : `coverage/index.html`
+
+### Récapitulatif global des 3 objectifs (professeur, 2026)
+
+| Objectif | Backend | Frontend | Selenium |
+|---|---|---|---|
+| ≥ 90 % couverture | 99,5 % lignes | 99,09 % lignes | — |
+| ≥ 90 % tests d'intégration | 98 tests, 18 endpoints | 129 tests, 9 intégration | 43 tests fonctionnels |
+| CI | `ci-backend.yml` ✅ | `ci-frontend.yml` ✅ | local (Ollama) |
