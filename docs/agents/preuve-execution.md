@@ -153,3 +153,22 @@ npm run lint
   ajouter sans demande explicite).
 
 ---
+## Objectifs complémentaires (professeur, 2026)
+
+### Couverture de code ≥ 90 %
+- Backend : 99,5 % lignes, 94,3 % branches (JaCoCo 0.8.12, seuil check 90 %)
+- Frontend : (à compléter après Vitest coverage)
+- Rapport : `target/site/jacoco/index.html`
+
+### Tests d'intégration Java ≥ 90 %
+- 90 tests (JUnit 5 + MockMvc), 18 endpoints couverts
+- FactureIntegrationTest, AuthClientIntegrationTest, DemandeIntegrationTest
+- Base de test : H2 en mémoire (`src/test/resources/application.properties`)
+- `.\mvnw.cmd clean test` → BUILD SUCCESS
+
+### Tests fonctionnels Selenium ≥ 90 %
+- 41 tests, Page Object Model, Selenium 4.29 + JUnit 5
+- Dépôt : `smartassurance-selenium`
+- Couverture : Login, Logout, Admin, Gestionnaire (Demandes + Factures),
+  Client (Dashboard + Demandes + Détails), Export Excel
+- `.\mvnw.cmd test` → 41/41
